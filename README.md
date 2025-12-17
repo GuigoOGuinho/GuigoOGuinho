@@ -1,4 +1,4 @@
-## Alô, eu sou o GuigoOGuinho 👋
+## Alô, eu sou o Guilherme 👋
 
 - 🔭 Estou no momento focando em projetos pessoais e da Universidade
 - 🌱 Atualmente estou melhorando minhas habilidades em java e aprendendo Spring Boot
